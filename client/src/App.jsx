@@ -32,7 +32,7 @@ function App() {
   const fetchUsers = async () => {
     try {
       const res = await axios.get(
-        "http://localhost:5000/api/auth/users"
+       "https://authsphere-backend-fem4.onrender.com/api/auth/users"
       );
 
       console.log(res.data);
@@ -55,8 +55,8 @@ function App() {
 
     try {
       const url = isLogin
-        ? "http://localhost:5000/api/auth/login"
-        : "http://localhost:5000/api/auth/register";
+        ?"https://authsphere-backend-fem4.onrender.com/api/auth/login"
+        : "https://authsphere-backend-fem4.onrender.com/api/auth/register";
 
       const res = await axios.post(url, formData);
 
@@ -73,7 +73,7 @@ function App() {
   const handlePasswordChange = async () => {
   try {
     const response = await axios.put(
-      "http://localhost:5000/api/auth/change-password",
+      "https://authsphere-backend-fem4.onrender.com/api/auth/change-password",
       {
         email: user.email,
         newPassword: newPassword,
@@ -102,7 +102,7 @@ function App() {
   const handleProfileUpdate = async () => {
     try {
       const res = await axios.put(
-        "http://localhost:5000/api/auth/update-profile",
+       "https://authsphere-backend-fem4.onrender.com/api/auth/update-profile",
         {
           email: user.email,
           name: editName,
@@ -125,7 +125,7 @@ function App() {
   const handleDeleteAccount = async () => {
     try {
       const res = await axios.delete(
-        "http://localhost:5000/api/auth/delete-account",
+       "https://authsphere-backend-fem4.onrender.com/api/auth/delete-account",
         {
           data: {
             email: user.email,
